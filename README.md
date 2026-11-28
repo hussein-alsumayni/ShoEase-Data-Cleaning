@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=200&section=header&text=ShopEase%20Data%20Cleaning&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dirty%20data%20%E2%86%92%20Clean%20data%20with%20Pandas%20%26%20NumPy&descAlignY=60&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=200&section=header&text=ShopEase%20Data%20Cleaning&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dirty%20data%20%E2%86%92%20Clean%20data%20with%20Pandas%20and%20NumPy&descAlignY=60&descSize=18" width="100%" alt="header"/>
 
 <p>
 <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
